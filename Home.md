@@ -1,7 +1,12 @@
 # Neurchi de multi paradoxien: Changements majeurs
 ## Introduction
-Le Mod Neurchi de Multi Paradoxien est un mod adapté à la communauté créée autour du groupe Facebook du même nom, et de son Discord.
+Le Mod Neurchi de Multi Paradoxien est un mod adapté à la communauté créée autour du [groupe Facebook](https://www.facebook.com/groups/826812107511694/) du même nom, et de son [Discord](https://discord.gg/2XeqByfmNJ).
+
 Il est créé pour varier l'expérience de jeu multijoueur par rapport à Vanilla, corriger un certain nombre de problèmes d'équilibrage de la version standard, et enfin pousser certains concepts négligés par Paradox, comme la militarisation de la Prusse qui est rendue plus dynamique.
+
+Le mod est [dispo sur Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2176112856) et son code source sur le présent Github, libre à forker.
+
+Pour rejoindre l'équipe de mod, adressez-vous aux admins sur le Discord ou sur Fb.
 
 ## Sommaire
 
