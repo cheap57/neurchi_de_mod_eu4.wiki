@@ -1,6 +1,4 @@
-Welcome to the neurchi_de_mod_eu4 wiki!
-
-#sommaire
+# Sommaire
 
 [Ages](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Ages)
 
