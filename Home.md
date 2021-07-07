@@ -1,4 +1,5 @@
-# Sommaire
+# Neurchi de multi paradoxien: Changements majeurs
+## Sommaire
 
 [Ages](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Ages)
 
