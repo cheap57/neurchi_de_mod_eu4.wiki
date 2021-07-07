@@ -10,6 +10,6 @@ Pour rejoindre l'équipe de mod, adressez-vous aux admins sur le Discord ou sur 
 
 ## Sommaire
 
-[Ages](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Ages)
-
-[Debuff des aborigènes & polynésiens](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Rework-Aborig%C3%A8nes-&-Polyn%C3%A9siens)
+* [Ages](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Ages)
+* [Regions coloniales]
+* [Debuff des aborigènes & polynésiens](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Rework-Aborig%C3%A8nes-&-Polyn%C3%A9siens)
