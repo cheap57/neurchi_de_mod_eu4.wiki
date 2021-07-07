@@ -17,6 +17,7 @@ Pour rejoindre l'équipe de mod, adressez-vous aux admins sur le Discord ou sur 
 * [Gouvernements](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Gouvernements)
 * [Professionalisme](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Professionalisme)
 * [Chine](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Chine)
+* [Doctrines](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Doctrines)
 * [Monuments](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Monuments)
 * [Qualité de vie](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Quali%20de%20vie)
 * [Institutions](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Institutions)
