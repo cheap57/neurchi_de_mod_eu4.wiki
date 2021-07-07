@@ -1,1 +1,1 @@
-i'm a custom sidebar. yay me!
+[Retour à l'accueil](https://github.com/cheap57/neurchi_de_mod_eu4/wiki/Neurchi-de-multi-paradoxien:-Changements-majeurs)
